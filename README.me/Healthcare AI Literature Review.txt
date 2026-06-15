@@ -1,0 +1,68 @@
+Healthcare AI Literature Review
+Project Overview
+
+This project presents a literature review on the application of Machine Learning (ML) in healthcare disease prediction and clinical decision support systems. The review analyzes five healthcare-related research papers that demonstrate how machine learning algorithms can assist healthcare professionals in diagnosing diseases, predicting health risks, and improving patient outcomes.
+
+Research Papers Reviewed
+Diabetes Prediction using Machine Learning
+Clinical Decision Support for Heart Disease
+Breast Cancer Prediction using Machine Learning
+Endometriosis Prediction using Machine Learning
+High-Risk Pregnancy Prediction using Machine Learning
+Objectives
+Understand the role of Machine Learning in healthcare.
+Analyze different disease prediction techniques.
+Compare the performance of various machine learning algorithms.
+Identify research gaps and future opportunities in healthcare AI.
+Develop research and literature review skills.
+Machine Learning Algorithms Studied
+K-Nearest Neighbour (KNN)
+Decision Tree (DT)
+Random Forest (RF)
+AdaBoost
+Naive Bayes
+XGBoost
+Support Vector Machine (SVM)
+Multilayer Perceptron (MLP)
+Deep Neural Networks (DNN)
+Key Findings
+Machine Learning significantly improves disease prediction accuracy.
+Ensemble learning and deep learning methods often achieve superior performance.
+Data preprocessing plays a critical role in prediction quality.
+Early disease detection can improve patient outcomes and reduce healthcare costs.
+Explainable AI and real-world clinical implementation remain important challenges.
+Research Gaps Identified
+Most studies focus on a single disease.
+Limited availability of diverse healthcare datasets.
+Data imbalance issues affect model performance.
+Lack of explainability in many machine learning models.
+Limited deployment in real clinical environments.
+Skills Learned
+
+Through this literature review project, I learned:
+
+Research paper reading and analysis
+Literature review preparation
+Comparative analysis of research studies
+Research gap identification
+Healthcare AI concepts
+Machine Learning applications in medicine
+Academic writing and documentation
+Future Work
+
+Future research can focus on:
+
+Multi-disease prediction systems
+Explainable Artificial Intelligence (XAI)
+Integration of medical imaging and clinical records
+Real-time healthcare decision support systems
+Large-scale healthcare datasets
+Author
+
+Zaid
+
+Data Science Student
+
+Disclaimer
+
+This project is created for educational and learning purposes. The review is based on selected healthcare machine learning research papers and is intended to demonstrate literature review methodology and healthcare AI concepts.
